@@ -1,0 +1,64 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f0e8;
+    color: #38352f;
+    font-family: Georgia, serif;
+    text-align: center;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 15px;
+}
+
+#mosaic {
+    display: grid;
+    grid-template-columns: repeat(28, 1fr);
+    gap: 2px;
+    width: 100%;
+    max-width: 840px;
+    margin: 30px auto;
+}
+
+.tile {
+    aspect-ratio: 1 / 1;
+}
+
+#season {
+    font-size: 24px;
+    font-weight: normal;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+button {
+    background: transparent;
+    border: 1px solid #777;
+    padding: 10px 18px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #38352f;
+    color: white;
+}
